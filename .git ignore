@@ -1,0 +1,39 @@
+# ========================================
+# Xilinx Vivado .gitignore - 8x8 Multiplier
+# ========================================
+
+# Vivado project files and logs
+*.xpr
+*.ipr
+*.xml
+*.jou
+*.log
+*.str
+
+# Vivado build & simulation directories
+.Xil/
+*.cache/
+*.hw/
+*.sim/
+*.runs/
+*.ip_user_files/
+*.gen/
+
+# Synthesis/Implementation checkpoints & protocol buffers
+*.dcp
+*.pb
+
+# Bitstreams (share via GitHub Releases instead)
+*.bit
+*.bin
+*.mcs
+*.ltx
+
+# Simulation waveform outputs
+*.vcd
+*.wlf
+*.fst
+
+# OS auto-generated files
+.DS_Store
+Thumbs.db
